@@ -2,4 +2,4 @@ Connector is a library written in Asymptote language to generate figures of elec
 
 For a full documentation of the Connector library take a look at the file Info.pdf
 
-![Drawing example](https://github.com/koalakoker/connector/blob/master/generated/ThreePhaseInverter.png)
+<img src="https://github.com/koalakoker/connector/blob/master/generated/ThreePhaseInverter.jpg" width="800">
