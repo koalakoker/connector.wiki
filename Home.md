@@ -4,5 +4,5 @@ An example of the image generated with connector is shown in figure. The source 
 For a full documentation of the Connector library take a look at the file Info.pdf
 
 <p align="center">
-  <img src="https://github.com/koalakoker/connector/blob/master/generated/ThreePhaseInverter.jpg" width="800">
+  <img src="https://github.com/koalakoker/connector/blob/master/generated/jpg/ThreePhaseInverter.jpg" width="800">
 </p>
